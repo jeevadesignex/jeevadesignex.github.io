@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeeva | Brand and motion designer</title>
+<meta name="description" content="Jeeva (DesignEx) designs brands and makes them move.">
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="cream">
+  <nav class="wrap"><strong>@jeevadesignex</strong><span><a href="#work">Work</a><a href="#video">Video</a><a href="#about">About</a><a href="#contact">Contact</a></span></nav>
+  <div class="wrap hero">
+    <img id="mascot" src="assets/img/mascot.png" alt="Jeeva's laughing mascot with headphones">
+    <div>
+      <h1>JEE<br>VA</h1>
+      <p>I design brands and make them move.</p>
+      <div class="pills">
+        <button class="pill brand" data-filter="brand" aria-pressed="false">Brand</button>
+        <button class="pill design" data-filter="design" aria-pressed="false">Design</button>
+        <button class="pill motion" data-filter="motion" aria-pressed="false">Motion</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="work" class="wrap"><h2>Work</h2><div id="projects" class="grid"></div></section>
+  <section id="video" class="wrap"><h2>Raw to edit</h2><div id="clips" class="grid"></div></section>
+  <section id="about" class="cream"><div class="wrap">
+    <h2>About me</h2>
+    <p>I'm Jeeva, a brand and motion designer with 3+ years across studio and freelance work. A maths background helps me build design as a system.</p>
+    <div class="grid">
+      <div><h3>Brand</h3><p>Identity, design systems, guidelines.</p></div>
+      <div><h3>Design</h3><p>Social, print, packaging, UI/UX.</p></div>
+      <div><h3>Motion</h3><p>Mascots, logo animation, Lottie, video editing.</p></div>
+    </div>
+    <p><a class="btn" href="assets/resume.pdf" download>Download resume</a></p>
+  </div></section>
+  <section id="contact" class="wrap">
+    <h2>Let's talk</h2>
+    <form id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+      <label>Name<input name="name" required></label>
+      <label>Email<input type="email" name="email" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+    <p class="links"><a href="mailto:jeevadesignex@outlook.com">jeevadesignex@outlook.com</a><a href="https://www.linkedin.com/in/jeevadesignex">LinkedIn</a><a href="https://www.behance.net/jeevadesignex">Behance</a><a href="https://www.youtube.com/@jeevadesignex">YouTube</a><a href="https://www.instagram.com/jeevadesignex">Instagram</a></p>
+  </section>
+</main>
+<script src="js/projects.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
